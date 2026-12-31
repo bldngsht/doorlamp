@@ -1,10 +1,12 @@
-# doorlamp
+<p align="center"><img src="pictures/doorlamp.png" width="96" height="96" alt="doorlamp"></p>
 
-**The fix for the human attention bottleneck: ten parallel agents, seven different projects, only one human to keep track.**
+<h1 align="center">doorlamp</h1>
+
+<p align="center"><strong>The fix for the human attention bottleneck: ten parallel agents, seven different projects, only one human to keep track.</strong></p>
+
+<p align="center">doorlamp is <em>not</em> a harness or a CLI wrapper. It is an attention layer:<br>it watches the agents you already run and shows you only what needs you.</p>
 
 Each agent stops when it needs an answer, often in a window you are not looking at, and its work stops with it. doorlamp brings you only what needs you, and what holds up other work comes first. Answer it there, and the agent goes on.
-
-doorlamp is *not* a harness or a CLI wrapper. It is an attention layer: it watches the agents you already run and shows you only what needs you.
 
 doorlamp is a Windows program that watches the coding agents working on your PC. Their questions, permission requests and finished work come to one list.
 
